@@ -8,6 +8,14 @@ nav_order: 100
 
 ---
 
+## v3.0.5
+_5/12/2026_
+
+- Actually fixed the compilation errors that should have been fixed previous version. Please report any bugs regarding UE 5.7 misbehaving with this new version
+- Fixed `PerInstanceRandom` not working anymore.
+
+---
+
 ## v3.0.4
 _25/09/2026_
 
